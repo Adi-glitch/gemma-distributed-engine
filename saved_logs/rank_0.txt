@@ -1,0 +1,478 @@
+[16:48:19] Process 0 started.
+[16:48:22] TP_Rank: 0 | DP_Rank: 0 | Params: 39.37M | Trainable: 39.37M
+[16:49:02] Process 0 started.
+[17:01:55] TP_Rank: 0 | DP_Rank: 0 | Params: 39.37M | Trainable: 39.37M
+[17:02:00] STEP 1 (Activations+Weights) | Curr Mem: 1.10GB | PEAK Mem: 10.20GB
+[17:02:02] STEP 11 (Activations+Weights) | Curr Mem: 1.10GB | PEAK Mem: 10.22GB
+[17:02:23] Step 160 | Loss: 9.7942 | Time: 122.73ms | LR: 0.000265
+[17:02:45] Step 320 | Loss: 8.6168 | Time: 160.33ms | LR: 0.000329
+[17:03:07] Step 480 | Loss: 7.3857 | Time: 147.32ms | LR: 0.000394
+[17:03:10] Step 500 | Validation Loss: 7.1520
+[17:03:10] Saved checkpoint: step 500
+[17:05:40] Process 0 started.
+[17:05:42] TP_Rank: 0 | DP_Rank: 0 | Params: 39.37M | Trainable: 39.37M
+[17:05:47] STEP 1 (Activations+Weights) | Curr Mem: 1.10GB | PEAK Mem: 10.20GB
+[17:05:48] STEP 11 (Activations+Weights) | Curr Mem: 1.10GB | PEAK Mem: 10.22GB
+[17:06:10] Step 160 | Loss: 9.7942 | Time: 120.77ms | LR: 0.000265
+[17:06:31] Step 320 | Loss: 8.6168 | Time: 148.32ms | LR: 0.000329
+[17:06:52] Step 480 | Loss: 7.3857 | Time: 135.18ms | LR: 0.000394
+[17:06:56] Step 500 | Validation Loss: 7.1520
+[17:06:56] Saved checkpoint: step 500
+[17:07:15] Step 640 | Loss: 6.3972 | Time: 119.66ms | LR: 0.000458
+[17:07:37] Step 800 | Loss: 6.0613 | Time: 141.35ms | LR: 0.000523
+[17:07:58] Step 960 | Loss: 5.9944 | Time: 159.66ms | LR: 0.000587
+[17:08:05] Step 1000 | Validation Loss: 5.9781
+[17:08:05] Saved checkpoint: step 1000
+[17:08:21] Step 1120 | Loss: 5.9606 | Time: 121.95ms | LR: 0.000600
+[17:08:41] Step 1280 | Loss: 5.8147 | Time: 154.71ms | LR: 0.000600
+[17:09:01] Step 1440 | Loss: 5.7783 | Time: 152.11ms | LR: 0.000600
+[17:09:11] Step 1500 | Validation Loss: 5.7661
+[17:09:11] Saved checkpoint: step 1500
+[17:09:25] Step 1600 | Loss: 5.7375 | Time: 130.27ms | LR: 0.000600
+[17:09:47] Step 1760 | Loss: 5.5766 | Time: 119.67ms | LR: 0.000600
+[17:10:08] Step 1920 | Loss: 5.4397 | Time: 129.74ms | LR: 0.000600
+[17:10:20] Step 2000 | Validation Loss: 5.4157
+[17:10:20] Saved checkpoint: step 2000
+[17:10:32] Step 2080 | Loss: 5.3788 | Time: 176.90ms | LR: 0.000600
+[17:10:53] Step 2240 | Loss: 5.2364 | Time: 137.62ms | LR: 0.000600
+[17:11:14] Step 2400 | Loss: 5.0440 | Time: 139.03ms | LR: 0.000600
+[17:11:29] Step 2500 | Validation Loss: 4.9857
+[17:11:29] Saved checkpoint: step 2500
+[17:11:38] Step 2560 | Loss: 4.9412 | Time: 154.05ms | LR: 0.000599
+[17:11:59] Step 2720 | Loss: 4.9192 | Time: 121.42ms | LR: 0.000599
+[17:12:20] Step 2880 | Loss: 4.7726 | Time: 144.76ms | LR: 0.000599
+[17:12:37] Step 3000 | Validation Loss: 4.6877
+[17:12:37] Saved checkpoint: step 3000
+[17:12:44] Step 3040 | Loss: 4.6345 | Time: 153.92ms | LR: 0.000599
+[17:13:05] Step 3200 | Loss: 4.5908 | Time: 148.87ms | LR: 0.000599
+[17:13:26] Step 3360 | Loss: 4.4071 | Time: 119.25ms | LR: 0.000599
+[17:13:48] Step 3500 | Validation Loss: 4.4035
+[17:13:48] Saved checkpoint: step 3500
+[17:13:51] Step 3520 | Loss: 4.4998 | Time: 144.78ms | LR: 0.000598
+[17:14:13] Step 3680 | Loss: 4.3347 | Time: 122.15ms | LR: 0.000598
+[17:14:35] Step 3840 | Loss: 4.3105 | Time: 110.33ms | LR: 0.000598
+[17:14:56] Step 4000 | Loss: 4.2016 | Time: 120.73ms | LR: 0.000598
+[17:14:57] Step 4000 | Validation Loss: 4.1892
+[17:14:57] Saved checkpoint: step 4000
+[17:15:18] Step 4160 | Loss: 4.1259 | Time: 139.23ms | LR: 0.000598
+[17:15:38] Step 4320 | Loss: 4.1755 | Time: 146.54ms | LR: 0.000597
+[17:16:01] Step 4480 | Loss: 4.0309 | Time: 145.70ms | LR: 0.000597
+[17:16:05] Step 4500 | Validation Loss: 4.0477
+[17:16:05] Saved checkpoint: step 4500
+[17:16:25] Step 4640 | Loss: 4.1168 | Time: 121.37ms | LR: 0.000597
+[17:16:47] Step 4800 | Loss: 4.0828 | Time: 164.68ms | LR: 0.000596
+[17:17:09] Step 4960 | Loss: 4.1404 | Time: 162.49ms | LR: 0.000596
+[17:17:15] Step 5000 | Validation Loss: 4.0831
+[17:17:15] Saved checkpoint: step 5000
+[17:17:31] Step 5120 | Loss: 4.0709 | Time: 168.02ms | LR: 0.000596
+[17:17:53] Step 5280 | Loss: 3.9593 | Time: 119.79ms | LR: 0.000596
+[17:18:14] Step 5440 | Loss: 3.9068 | Time: 164.84ms | LR: 0.000595
+[17:18:24] Step 5500 | Validation Loss: 3.9216
+[17:18:24] Saved checkpoint: step 5500
+[17:18:38] Step 5600 | Loss: 3.8584 | Time: 120.42ms | LR: 0.000595
+[17:19:00] Step 5760 | Loss: 3.9774 | Time: 155.15ms | LR: 0.000594
+[17:19:21] Step 5920 | Loss: 3.7424 | Time: 134.51ms | LR: 0.000594
+[17:19:33] Step 6000 | Validation Loss: 3.8745
+[17:19:33] Saved checkpoint: step 6000
+[17:19:44] Step 6080 | Loss: 3.8934 | Time: 134.37ms | LR: 0.000594
+[17:20:06] Step 6240 | Loss: 3.8828 | Time: 136.24ms | LR: 0.000593
+[17:20:27] Step 6400 | Loss: 3.8853 | Time: 143.24ms | LR: 0.000593
+[17:20:42] Step 6500 | Validation Loss: 3.9134
+[17:20:42] Saved checkpoint: step 6500
+[17:20:51] Step 6560 | Loss: 3.8769 | Time: 152.84ms | LR: 0.000592
+[17:21:12] Step 6720 | Loss: 3.8458 | Time: 187.22ms | LR: 0.000592
+[17:21:34] Step 6880 | Loss: 3.8363 | Time: 121.91ms | LR: 0.000592
+[17:21:50] Step 7000 | Validation Loss: 3.8207
+[17:21:50] Saved checkpoint: step 7000
+[17:21:56] Step 7040 | Loss: 3.7083 | Time: 118.19ms | LR: 0.000591
+[17:22:15] Step 7200 | Loss: 3.7798 | Time: 141.81ms | LR: 0.000591
+[17:22:37] Step 7360 | Loss: 3.8478 | Time: 118.33ms | LR: 0.000590
+[17:22:57] Step 7500 | Validation Loss: 3.7395
+[17:22:57] Saved checkpoint: step 7500
+[17:23:00] Step 7520 | Loss: 3.7747 | Time: 150.15ms | LR: 0.000590
+[17:23:21] Step 7680 | Loss: 3.6783 | Time: 122.28ms | LR: 0.000589
+[17:23:43] Step 7840 | Loss: 3.8054 | Time: 119.42ms | LR: 0.000589
+[17:24:05] Step 8000 | Loss: 3.7487 | Time: 140.56ms | LR: 0.000588
+[17:24:06] Step 8000 | Validation Loss: 3.7037
+[17:24:06] Saved checkpoint: step 8000
+[17:24:29] Step 8160 | Loss: 3.7325 | Time: 145.23ms | LR: 0.000588
+[17:24:50] Step 8320 | Loss: 3.6109 | Time: 141.92ms | LR: 0.000587
+[17:25:11] Step 8480 | Loss: 3.6715 | Time: 119.38ms | LR: 0.000586
+[17:25:15] Step 8500 | Validation Loss: 3.6786
+[17:25:15] Saved checkpoint: step 8500
+[17:25:33] Step 8640 | Loss: 3.6581 | Time: 115.13ms | LR: 0.000586
+[17:25:55] Step 8800 | Loss: 3.6702 | Time: 149.05ms | LR: 0.000585
+[17:26:16] Step 8960 | Loss: 3.6725 | Time: 131.42ms | LR: 0.000585
+[17:26:22] Step 9000 | Validation Loss: 3.6396
+[17:26:22] Saved checkpoint: step 9000
+[17:26:40] Step 9120 | Loss: 3.5494 | Time: 121.91ms | LR: 0.000584
+[17:27:03] Step 9280 | Loss: 3.5994 | Time: 147.68ms | LR: 0.000583
+[17:27:23] Step 9440 | Loss: 3.5915 | Time: 127.11ms | LR: 0.000583
+[17:27:32] Step 9500 | Validation Loss: 3.6166
+[17:27:32] Saved checkpoint: step 9500
+[17:27:46] Step 9600 | Loss: 3.5560 | Time: 145.61ms | LR: 0.000582
+[17:28:07] Step 9760 | Loss: 3.5947 | Time: 163.45ms | LR: 0.000582
+[17:28:29] Step 9920 | Loss: 3.5523 | Time: 148.59ms | LR: 0.000581
+[17:28:40] Step 10000 | Validation Loss: 3.5803
+[17:28:40] Saved checkpoint: step 10000
+[17:28:53] Step 10080 | Loss: 3.6118 | Time: 144.60ms | LR: 0.000580
+[17:29:14] Step 10240 | Loss: 3.6047 | Time: 131.51ms | LR: 0.000579
+[17:29:36] Step 10400 | Loss: 3.5372 | Time: 143.52ms | LR: 0.000579
+[17:29:50] Step 10500 | Validation Loss: 3.5680
+[17:29:50] Saved checkpoint: step 10500
+[17:29:59] Step 10560 | Loss: 3.5724 | Time: 134.11ms | LR: 0.000578
+[17:30:20] Step 10720 | Loss: 3.5769 | Time: 147.04ms | LR: 0.000577
+[17:30:41] Step 10880 | Loss: 3.5619 | Time: 154.14ms | LR: 0.000577
+[17:30:59] Step 11000 | Validation Loss: 3.5171
+[17:30:59] Saved checkpoint: step 11000
+[17:31:05] Step 11040 | Loss: 3.4618 | Time: 158.95ms | LR: 0.000576
+[17:31:27] Step 11200 | Loss: 3.5973 | Time: 137.82ms | LR: 0.000575
+[17:31:49] Step 11360 | Loss: 3.4538 | Time: 126.54ms | LR: 0.000574
+[17:32:08] Step 11500 | Validation Loss: 3.5368
+[17:32:08] Saved checkpoint: step 11500
+[17:32:12] Step 11520 | Loss: 3.4848 | Time: 127.99ms | LR: 0.000573
+[17:32:32] Step 11680 | Loss: 3.5374 | Time: 118.49ms | LR: 0.000573
+[17:32:54] Step 11840 | Loss: 3.4300 | Time: 165.66ms | LR: 0.000572
+[17:33:16] Step 12000 | Loss: 3.4286 | Time: 119.35ms | LR: 0.000571
+[17:33:17] Step 12000 | Validation Loss: 3.5095
+[17:33:17] Saved checkpoint: step 12000
+[17:33:40] Step 12160 | Loss: 3.3410 | Time: 143.86ms | LR: 0.000570
+[17:34:02] Step 12320 | Loss: 3.4703 | Time: 121.97ms | LR: 0.000569
+[17:34:23] Step 12480 | Loss: 3.5236 | Time: 121.82ms | LR: 0.000569
+[17:34:28] Step 12500 | Validation Loss: 3.4730
+[17:34:28] Saved checkpoint: step 12500
+[17:34:48] Step 12640 | Loss: 3.4075 | Time: 118.42ms | LR: 0.000568
+[17:35:09] Step 12800 | Loss: 3.4665 | Time: 136.07ms | LR: 0.000567
+[17:35:29] Step 12960 | Loss: 3.4256 | Time: 143.34ms | LR: 0.000566
+[17:35:36] Step 13000 | Validation Loss: 3.4594
+[17:35:36] Saved checkpoint: step 13000
+[17:35:52] Step 13120 | Loss: 3.5175 | Time: 157.11ms | LR: 0.000565
+[17:36:14] Step 13280 | Loss: 3.3619 | Time: 147.70ms | LR: 0.000564
+[17:36:36] Step 13440 | Loss: 3.3872 | Time: 139.73ms | LR: 0.000563
+[17:36:45] Step 13500 | Validation Loss: 3.4382
+[17:36:45] Saved checkpoint: step 13500
+[17:36:59] Step 13600 | Loss: 3.3234 | Time: 150.35ms | LR: 0.000562
+[17:37:20] Step 13760 | Loss: 3.5327 | Time: 165.41ms | LR: 0.000561
+[17:37:40] Step 13920 | Loss: 3.3548 | Time: 130.00ms | LR: 0.000560
+[17:37:53] Step 14000 | Validation Loss: 3.4193
+[17:37:53] Saved checkpoint: step 14000
+[17:38:04] Step 14080 | Loss: 3.4127 | Time: 121.70ms | LR: 0.000559
+[17:38:26] Step 14240 | Loss: 3.4710 | Time: 158.18ms | LR: 0.000558
+[17:38:48] Step 14400 | Loss: 3.3962 | Time: 148.19ms | LR: 0.000557
+[17:39:01] Step 14500 | Validation Loss: 3.4145
+[17:39:01] Saved checkpoint: step 14500
+[17:39:10] Step 14560 | Loss: 3.3150 | Time: 139.84ms | LR: 0.000556
+[17:39:32] Step 14720 | Loss: 3.3858 | Time: 120.13ms | LR: 0.000555
+[17:39:53] Step 14880 | Loss: 3.2847 | Time: 125.21ms | LR: 0.000554
+[17:40:10] Step 15000 | Validation Loss: 3.3809
+[17:40:10] Saved checkpoint: step 15000
+[17:40:16] Step 15040 | Loss: 3.2755 | Time: 121.85ms | LR: 0.000553
+[17:40:38] Step 15200 | Loss: 3.2513 | Time: 116.18ms | LR: 0.000552
+[17:40:59] Step 15360 | Loss: 3.3662 | Time: 108.89ms | LR: 0.000551
+[17:41:19] Step 15500 | Validation Loss: 3.3718
+[17:41:19] Saved checkpoint: step 15500
+[17:41:23] Step 15520 | Loss: 3.3562 | Time: 133.30ms | LR: 0.000550
+[17:41:46] Step 15680 | Loss: 3.4026 | Time: 148.81ms | LR: 0.000549
+[17:42:07] Step 15840 | Loss: 3.3316 | Time: 162.20ms | LR: 0.000548
+[17:42:28] Step 16000 | Loss: 3.4162 | Time: 122.63ms | LR: 0.000547
+[17:42:29] Step 16000 | Validation Loss: 3.3625
+[17:42:29] Saved checkpoint: step 16000
+[17:42:51] Step 16160 | Loss: 3.2625 | Time: 188.79ms | LR: 0.000546
+[17:43:15] Step 16320 | Loss: 3.2661 | Time: 125.53ms | LR: 0.000545
+[17:43:36] Step 16480 | Loss: 3.4402 | Time: 175.36ms | LR: 0.000544
+[17:43:39] Step 16500 | Validation Loss: 3.3517
+[17:43:39] Saved checkpoint: step 16500
+[17:43:59] Step 16640 | Loss: 3.2680 | Time: 143.27ms | LR: 0.000543
+[17:44:22] Step 16800 | Loss: 3.3601 | Time: 146.58ms | LR: 0.000541
+[17:44:44] Step 16960 | Loss: 3.2433 | Time: 140.30ms | LR: 0.000540
+[17:44:51] Step 17000 | Validation Loss: 3.3392
+[17:44:51] Saved checkpoint: step 17000
+[17:45:07] Step 17120 | Loss: 3.2597 | Time: 137.87ms | LR: 0.000539
+[17:45:30] Step 17280 | Loss: 3.2686 | Time: 161.73ms | LR: 0.000538
+[17:45:51] Step 17440 | Loss: 3.1936 | Time: 121.94ms | LR: 0.000537
+[17:46:00] Step 17500 | Validation Loss: 3.3352
+[17:46:00] Saved checkpoint: step 17500
+[17:46:14] Step 17600 | Loss: 3.4299 | Time: 140.42ms | LR: 0.000536
+[17:46:35] Step 17760 | Loss: 3.3323 | Time: 144.60ms | LR: 0.000534
+[17:46:57] Step 17920 | Loss: 3.2791 | Time: 141.21ms | LR: 0.000533
+[17:47:09] Step 18000 | Validation Loss: 3.2941
+[17:47:09] Saved checkpoint: step 18000
+[17:47:20] Step 18080 | Loss: 3.2089 | Time: 109.85ms | LR: 0.000532
+[17:47:41] Step 18240 | Loss: 3.2333 | Time: 158.95ms | LR: 0.000531
+[17:48:02] Step 18400 | Loss: 3.3754 | Time: 122.18ms | LR: 0.000530
+[17:48:16] Step 18500 | Validation Loss: 3.3079
+[17:48:16] Saved checkpoint: step 18500
+[17:48:24] Step 18560 | Loss: 3.3910 | Time: 141.35ms | LR: 0.000528
+[17:48:46] Step 18720 | Loss: 3.3224 | Time: 146.96ms | LR: 0.000527
+[17:49:08] Step 18880 | Loss: 3.1868 | Time: 128.98ms | LR: 0.000526
+[17:49:24] Step 19000 | Validation Loss: 3.3010
+[17:49:24] Saved checkpoint: step 19000
+[17:49:30] Step 19040 | Loss: 3.2471 | Time: 158.77ms | LR: 0.000525
+[17:49:50] Step 19200 | Loss: 3.3644 | Time: 121.92ms | LR: 0.000523
+[17:50:11] Step 19360 | Loss: 3.3600 | Time: 120.88ms | LR: 0.000522
+[17:50:31] Step 19500 | Validation Loss: 3.2828
+[17:50:31] Saved checkpoint: step 19500
+[17:50:35] Step 19520 | Loss: 3.4460 | Time: 122.25ms | LR: 0.000521
+[17:50:56] Step 19680 | Loss: 3.2381 | Time: 122.40ms | LR: 0.000519
+[17:51:17] Step 19840 | Loss: 3.2523 | Time: 118.32ms | LR: 0.000518
+[17:51:39] Step 20000 | Loss: 3.2513 | Time: 123.73ms | LR: 0.000517
+[17:51:40] Step 20000 | Validation Loss: 3.2815
+[17:51:40] Saved checkpoint: step 20000
+[17:52:02] Step 20160 | Loss: 3.3373 | Time: 148.67ms | LR: 0.000515
+[17:52:24] Step 20320 | Loss: 3.3697 | Time: 121.05ms | LR: 0.000514
+[17:52:46] Step 20480 | Loss: 3.1750 | Time: 122.85ms | LR: 0.000513
+[17:52:50] Step 20500 | Validation Loss: 3.2951
+[17:52:50] Saved checkpoint: step 20500
+[17:53:09] Step 20640 | Loss: 3.3243 | Time: 158.80ms | LR: 0.000511
+[17:53:30] Step 20800 | Loss: 3.3236 | Time: 144.10ms | LR: 0.000510
+[17:53:50] Step 20960 | Loss: 3.1481 | Time: 159.71ms | LR: 0.000509
+[17:53:57] Step 21000 | Validation Loss: 3.2442
+[17:53:57] Saved checkpoint: step 21000
+[17:54:13] Step 21120 | Loss: 3.3580 | Time: 125.77ms | LR: 0.000507
+[17:54:35] Step 21280 | Loss: 3.3299 | Time: 121.91ms | LR: 0.000506
+[17:54:55] Step 21440 | Loss: 3.1852 | Time: 123.41ms | LR: 0.000504
+[17:55:04] Step 21500 | Validation Loss: 3.2632
+[17:55:04] Saved checkpoint: step 21500
+[17:55:18] Step 21600 | Loss: 3.3514 | Time: 146.87ms | LR: 0.000503
+[17:55:40] Step 21760 | Loss: 3.1577 | Time: 116.61ms | LR: 0.000502
+[17:56:00] Step 21920 | Loss: 3.2578 | Time: 122.42ms | LR: 0.000500
+[17:56:12] Step 22000 | Validation Loss: 3.2634
+[17:56:12] Saved checkpoint: step 22000
+[17:56:23] Step 22080 | Loss: 3.2826 | Time: 148.92ms | LR: 0.000499
+[17:56:45] Step 22240 | Loss: 3.3727 | Time: 132.90ms | LR: 0.000497
+[17:57:06] Step 22400 | Loss: 3.2532 | Time: 110.72ms | LR: 0.000496
+[17:57:20] Step 22500 | Validation Loss: 3.2641
+[17:57:20] Saved checkpoint: step 22500
+[17:57:29] Step 22560 | Loss: 3.2341 | Time: 145.44ms | LR: 0.000494
+[17:57:50] Step 22720 | Loss: 3.2735 | Time: 156.57ms | LR: 0.000493
+[17:58:12] Step 22880 | Loss: 3.2899 | Time: 116.16ms | LR: 0.000492
+[17:58:29] Step 23000 | Validation Loss: 3.2339
+[17:58:29] Saved checkpoint: step 23000
+[17:58:35] Step 23040 | Loss: 3.2365 | Time: 141.93ms | LR: 0.000490
+[17:58:57] Step 23200 | Loss: 3.2115 | Time: 170.76ms | LR: 0.000489
+[17:59:19] Step 23360 | Loss: 3.2090 | Time: 184.36ms | LR: 0.000487
+[17:59:38] Step 23500 | Validation Loss: 3.2304
+[17:59:38] Saved checkpoint: step 23500
+[17:59:42] Step 23520 | Loss: 3.1178 | Time: 131.97ms | LR: 0.000486
+[18:00:03] Step 23680 | Loss: 3.2137 | Time: 152.24ms | LR: 0.000484
+[18:00:24] Step 23840 | Loss: 3.3132 | Time: 142.50ms | LR: 0.000483
+[18:00:45] Step 24000 | Loss: 3.2372 | Time: 148.20ms | LR: 0.000481
+[18:00:46] Step 24000 | Validation Loss: 3.2413
+[18:00:46] Saved checkpoint: step 24000
+[18:01:08] Step 24160 | Loss: 3.3373 | Time: 130.96ms | LR: 0.000480
+[18:01:29] Step 24320 | Loss: 3.2129 | Time: 158.06ms | LR: 0.000478
+[18:01:51] Step 24480 | Loss: 3.2381 | Time: 147.70ms | LR: 0.000476
+[18:01:54] Step 24500 | Validation Loss: 3.2025
+[18:01:54] Saved checkpoint: step 24500
+[18:02:14] Step 24640 | Loss: 3.2051 | Time: 137.92ms | LR: 0.000475
+[18:02:37] Step 24800 | Loss: 3.1357 | Time: 150.76ms | LR: 0.000473
+[18:02:58] Step 24960 | Loss: 3.2064 | Time: 123.37ms | LR: 0.000472
+[18:03:05] Step 25000 | Validation Loss: 3.2118
+[18:03:05] Saved checkpoint: step 25000
+[18:03:21] Step 25120 | Loss: 3.0564 | Time: 133.60ms | LR: 0.000470
+[18:03:43] Step 25280 | Loss: 3.2569 | Time: 161.34ms | LR: 0.000469
+[18:04:03] Step 25440 | Loss: 3.1549 | Time: 151.99ms | LR: 0.000467
+[18:04:12] Step 25500 | Validation Loss: 3.2006
+[18:04:12] Saved checkpoint: step 25500
+[18:04:26] Step 25600 | Loss: 3.1754 | Time: 147.08ms | LR: 0.000466
+[18:04:47] Step 25760 | Loss: 3.2000 | Time: 153.11ms | LR: 0.000464
+[18:05:09] Step 25920 | Loss: 3.1560 | Time: 150.69ms | LR: 0.000462
+[18:05:21] Step 26000 | Validation Loss: 3.2168
+[18:05:21] Saved checkpoint: step 26000
+[18:05:31] Step 26080 | Loss: 3.1941 | Time: 155.71ms | LR: 0.000461
+[18:05:52] Step 26240 | Loss: 3.2052 | Time: 127.62ms | LR: 0.000459
+[18:06:13] Step 26400 | Loss: 3.1875 | Time: 122.64ms | LR: 0.000458
+[18:06:28] Step 26500 | Validation Loss: 3.2064
+[18:06:28] Saved checkpoint: step 26500
+[18:06:36] Step 26560 | Loss: 3.1915 | Time: 126.75ms | LR: 0.000456
+[18:06:58] Step 26720 | Loss: 3.1923 | Time: 153.50ms | LR: 0.000454
+[18:07:18] Step 26880 | Loss: 3.1840 | Time: 126.31ms | LR: 0.000453
+[18:07:35] Step 27000 | Validation Loss: 3.2134
+[18:07:35] Saved checkpoint: step 27000
+[18:07:41] Step 27040 | Loss: 3.2927 | Time: 129.36ms | LR: 0.000451
+[18:08:02] Step 27200 | Loss: 3.2235 | Time: 145.05ms | LR: 0.000449
+[18:08:23] Step 27360 | Loss: 3.3532 | Time: 121.76ms | LR: 0.000448
+[18:08:44] Step 27500 | Validation Loss: 3.2024
+[18:08:44] Saved checkpoint: step 27500
+[18:08:47] Step 27520 | Loss: 3.1618 | Time: 109.66ms | LR: 0.000446
+[18:09:08] Step 27680 | Loss: 3.1769 | Time: 171.94ms | LR: 0.000444
+[18:09:29] Step 27840 | Loss: 3.1752 | Time: 115.03ms | LR: 0.000443
+[18:09:50] Step 28000 | Loss: 3.2598 | Time: 139.04ms | LR: 0.000441
+[18:09:51] Step 28000 | Validation Loss: 3.1975
+[18:09:51] Saved checkpoint: step 28000
+[18:10:13] Step 28160 | Loss: 3.1389 | Time: 145.89ms | LR: 0.000439
+[18:10:34] Step 28320 | Loss: 3.2410 | Time: 121.66ms | LR: 0.000438
+[18:10:56] Step 28480 | Loss: 3.2032 | Time: 143.25ms | LR: 0.000436
+[18:11:00] Step 28500 | Validation Loss: 3.2083
+[18:11:00] Saved checkpoint: step 28500
+[18:11:18] Step 28640 | Loss: 3.2995 | Time: 106.82ms | LR: 0.000434
+[18:11:39] Step 28800 | Loss: 3.2228 | Time: 154.01ms | LR: 0.000433
+[18:11:59] Step 28960 | Loss: 3.2869 | Time: 131.13ms | LR: 0.000431
+[18:12:06] Step 29000 | Validation Loss: 3.1826
+[18:12:06] Saved checkpoint: step 29000
+[18:12:23] Step 29120 | Loss: 3.1269 | Time: 121.57ms | LR: 0.000429
+[18:12:43] Step 29280 | Loss: 3.1867 | Time: 144.75ms | LR: 0.000428
+[18:13:05] Step 29440 | Loss: 3.2334 | Time: 156.00ms | LR: 0.000426
+[18:13:14] Step 29500 | Validation Loss: 3.1603
+[18:13:14] Saved checkpoint: step 29500
+[18:13:27] Step 29600 | Loss: 3.1654 | Time: 122.47ms | LR: 0.000424
+[18:13:48] Step 29760 | Loss: 3.1694 | Time: 122.01ms | LR: 0.000422
+[18:14:09] Step 29920 | Loss: 3.0874 | Time: 122.77ms | LR: 0.000421
+[18:14:20] Step 30000 | Validation Loss: 3.1744
+[18:14:20] Saved checkpoint: step 30000
+[18:14:31] Step 30080 | Loss: 3.1532 | Time: 139.53ms | LR: 0.000419
+[18:14:52] Step 30240 | Loss: 3.1066 | Time: 124.24ms | LR: 0.000417
+[18:15:12] Step 30400 | Loss: 3.1855 | Time: 159.73ms | LR: 0.000415
+[18:15:25] Step 30500 | Validation Loss: 3.1678
+[18:15:25] Saved checkpoint: step 30500
+[18:15:33] Step 30560 | Loss: 3.2833 | Time: 115.98ms | LR: 0.000414
+[18:15:54] Step 30720 | Loss: 3.2313 | Time: 130.26ms | LR: 0.000412
+[18:16:16] Step 30880 | Loss: 3.1282 | Time: 123.63ms | LR: 0.000410
+[18:16:33] Step 31000 | Validation Loss: 3.1646
+[18:16:33] Saved checkpoint: step 31000
+[18:16:39] Step 31040 | Loss: 3.1877 | Time: 121.62ms | LR: 0.000408
+[18:17:02] Step 31200 | Loss: 3.1699 | Time: 157.59ms | LR: 0.000407
+[18:17:23] Step 31360 | Loss: 3.0946 | Time: 147.26ms | LR: 0.000405
+[18:17:43] Step 31500 | Validation Loss: 3.1650
+[18:17:43] Saved checkpoint: step 31500
+[18:17:47] Step 31520 | Loss: 3.0972 | Time: 122.61ms | LR: 0.000403
+[18:18:08] Step 31680 | Loss: 3.3235 | Time: 122.82ms | LR: 0.000401
+[18:18:30] Step 31840 | Loss: 3.1895 | Time: 119.31ms | LR: 0.000400
+[18:18:53] Step 32000 | Loss: 3.2565 | Time: 153.66ms | LR: 0.000398
+[18:18:54] Step 32000 | Validation Loss: 3.1791
+[18:18:54] Saved checkpoint: step 32000
+[18:19:16] Step 32160 | Loss: 3.0783 | Time: 123.18ms | LR: 0.000396
+[18:19:37] Step 32320 | Loss: 3.1324 | Time: 141.50ms | LR: 0.000394
+[18:19:59] Step 32480 | Loss: 3.1265 | Time: 134.37ms | LR: 0.000393
+[18:20:03] Step 32500 | Validation Loss: 3.1748
+[18:20:03] Saved checkpoint: step 32500
+[18:20:23] Step 32640 | Loss: 3.0793 | Time: 123.19ms | LR: 0.000391
+[18:20:44] Step 32800 | Loss: 3.2006 | Time: 125.92ms | LR: 0.000389
+[18:21:05] Step 32960 | Loss: 3.0823 | Time: 145.25ms | LR: 0.000387
+[18:21:12] Step 33000 | Validation Loss: 3.2094
+[18:21:12] Saved checkpoint: step 33000
+[18:21:28] Step 33120 | Loss: 3.1444 | Time: 135.37ms | LR: 0.000385
+[18:21:50] Step 33280 | Loss: 3.0801 | Time: 137.84ms | LR: 0.000384
+[18:22:12] Step 33440 | Loss: 3.1193 | Time: 122.49ms | LR: 0.000382
+[18:22:21] Step 33500 | Validation Loss: 3.1552
+[18:22:21] Saved checkpoint: step 33500
+[18:22:35] Step 33600 | Loss: 3.2227 | Time: 152.01ms | LR: 0.000380
+[18:22:56] Step 33760 | Loss: 3.0815 | Time: 145.61ms | LR: 0.000378
+[18:23:18] Step 33920 | Loss: 3.0550 | Time: 140.81ms | LR: 0.000376
+[18:23:30] Step 34000 | Validation Loss: 3.1369
+[18:23:30] Saved checkpoint: step 34000
+[18:23:42] Step 34080 | Loss: 3.1239 | Time: 127.56ms | LR: 0.000375
+[18:24:03] Step 34240 | Loss: 3.2788 | Time: 111.07ms | LR: 0.000373
+[18:24:24] Step 34400 | Loss: 3.0766 | Time: 146.22ms | LR: 0.000371
+[18:24:38] Step 34500 | Validation Loss: 3.1373
+[18:24:38] Saved checkpoint: step 34500
+[18:24:46] Step 34560 | Loss: 3.1810 | Time: 118.34ms | LR: 0.000369
+[18:25:08] Step 34720 | Loss: 3.1680 | Time: 158.28ms | LR: 0.000367
+[18:25:29] Step 34880 | Loss: 3.0840 | Time: 158.32ms | LR: 0.000365
+[18:25:46] Step 35000 | Validation Loss: 3.1682
+[18:25:46] Saved checkpoint: step 35000
+[18:25:52] Step 35040 | Loss: 3.1808 | Time: 162.74ms | LR: 0.000364
+[18:26:13] Step 35200 | Loss: 3.1615 | Time: 143.57ms | LR: 0.000362
+[18:26:35] Step 35360 | Loss: 3.1946 | Time: 130.12ms | LR: 0.000360
+[18:26:55] Step 35500 | Validation Loss: 3.1446
+[18:26:55] Saved checkpoint: step 35500
+[18:26:58] Step 35520 | Loss: 3.0993 | Time: 119.41ms | LR: 0.000358
+[18:27:21] Step 35680 | Loss: 3.0950 | Time: 119.14ms | LR: 0.000356
+[18:27:41] Step 35840 | Loss: 3.2302 | Time: 150.59ms | LR: 0.000355
+[18:28:02] Step 36000 | Loss: 3.2657 | Time: 122.08ms | LR: 0.000353
+[18:28:03] Step 36000 | Validation Loss: 3.1401
+[18:28:03] Saved checkpoint: step 36000
+[18:28:25] Step 36160 | Loss: 3.1777 | Time: 161.03ms | LR: 0.000351
+[18:28:45] Step 36320 | Loss: 3.1729 | Time: 120.10ms | LR: 0.000349
+[18:29:06] Step 36480 | Loss: 3.2267 | Time: 145.90ms | LR: 0.000347
+[18:29:09] Step 36500 | Validation Loss: 3.1307
+[18:29:09] Saved checkpoint: step 36500
+[18:29:27] Step 36640 | Loss: 3.2601 | Time: 143.55ms | LR: 0.000345
+[18:29:48] Step 36800 | Loss: 3.1335 | Time: 135.91ms | LR: 0.000344
+[18:30:09] Step 36960 | Loss: 3.1079 | Time: 161.67ms | LR: 0.000342
+[18:30:16] Step 37000 | Validation Loss: 3.1466
+[18:30:16] Saved checkpoint: step 37000
+[18:30:33] Step 37120 | Loss: 3.1114 | Time: 110.64ms | LR: 0.000340
+[18:30:55] Step 37280 | Loss: 3.1465 | Time: 175.91ms | LR: 0.000338
+[18:31:16] Step 37440 | Loss: 3.1707 | Time: 178.67ms | LR: 0.000336
+[18:31:25] Step 37500 | Validation Loss: 3.1404
+[18:31:25] Saved checkpoint: step 37500
+[18:31:39] Step 37600 | Loss: 3.0577 | Time: 152.46ms | LR: 0.000334
+[18:31:59] Step 37760 | Loss: 3.1914 | Time: 187.40ms | LR: 0.000333
+[18:32:21] Step 37920 | Loss: 3.2427 | Time: 185.46ms | LR: 0.000331
+[18:32:32] Step 38000 | Validation Loss: 3.1005
+[18:32:32] Saved checkpoint: step 38000
+[18:32:44] Step 38080 | Loss: 3.0567 | Time: 157.19ms | LR: 0.000329
+[18:33:04] Step 38240 | Loss: 3.2772 | Time: 122.20ms | LR: 0.000327
+[18:33:25] Step 38400 | Loss: 3.0532 | Time: 122.61ms | LR: 0.000325
+[18:33:40] Step 38500 | Validation Loss: 3.1360
+[18:33:40] Saved checkpoint: step 38500
+[18:33:49] Step 38560 | Loss: 3.2063 | Time: 125.13ms | LR: 0.000323
+[18:34:11] Step 38720 | Loss: 3.1005 | Time: 140.21ms | LR: 0.000322
+[18:34:32] Step 38880 | Loss: 3.1430 | Time: 110.42ms | LR: 0.000320
+[18:34:51] Step 39000 | Validation Loss: 3.1045
+[18:34:51] Saved checkpoint: step 39000
+[18:34:57] Step 39040 | Loss: 3.1632 | Time: 156.29ms | LR: 0.000318
+[18:35:18] Step 39200 | Loss: 3.1473 | Time: 130.96ms | LR: 0.000316
+[18:35:40] Step 39360 | Loss: 3.2147 | Time: 147.10ms | LR: 0.000314
+[18:36:00] Step 39500 | Validation Loss: 3.1160
+[18:36:00] Saved checkpoint: step 39500
+[18:36:03] Step 39520 | Loss: 3.2062 | Time: 142.54ms | LR: 0.000312
+[18:36:24] Step 39680 | Loss: 3.0766 | Time: 122.22ms | LR: 0.000311
+[18:36:46] Step 39840 | Loss: 3.1821 | Time: 127.90ms | LR: 0.000309
+[18:37:07] Step 40000 | Loss: 3.0196 | Time: 109.71ms | LR: 0.000307
+[18:37:09] Step 40000 | Validation Loss: 3.1335
+[18:37:09] Saved checkpoint: step 40000
+[18:37:30] Step 40160 | Loss: 3.1019 | Time: 140.72ms | LR: 0.000305
+[18:37:51] Step 40320 | Loss: 3.2691 | Time: 142.83ms | LR: 0.000303
+[18:38:12] Step 40480 | Loss: 3.0612 | Time: 123.03ms | LR: 0.000301
+[18:38:16] Step 40500 | Validation Loss: 3.1292
+[18:38:16] Saved checkpoint: step 40500
+[18:38:35] Step 40640 | Loss: 2.9661 | Time: 178.84ms | LR: 0.000300
+[18:38:55] Step 40800 | Loss: 3.0563 | Time: 127.94ms | LR: 0.000298
+[18:39:17] Step 40960 | Loss: 3.0827 | Time: 123.05ms | LR: 0.000296
+[18:39:23] Step 41000 | Validation Loss: 3.1331
+[18:39:23] Saved checkpoint: step 41000
+[18:39:40] Step 41120 | Loss: 3.1093 | Time: 138.84ms | LR: 0.000294
+[18:40:02] Step 41280 | Loss: 3.1801 | Time: 120.85ms | LR: 0.000292
+[18:40:24] Step 41440 | Loss: 3.1861 | Time: 121.38ms | LR: 0.000291
+[18:40:33] Step 41500 | Validation Loss: 3.0862
+[18:40:33] Saved checkpoint: step 41500
+[18:40:48] Step 41600 | Loss: 3.1675 | Time: 151.31ms | LR: 0.000289
+[18:41:08] Step 41760 | Loss: 3.1279 | Time: 122.44ms | LR: 0.000287
+[18:41:30] Step 41920 | Loss: 3.1710 | Time: 155.82ms | LR: 0.000285
+[18:41:42] Step 42000 | Validation Loss: 3.1329
+[18:41:42] Saved checkpoint: step 42000
+[18:41:53] Step 42080 | Loss: 3.1411 | Time: 124.23ms | LR: 0.000283
+[18:42:16] Step 42240 | Loss: 3.0723 | Time: 121.50ms | LR: 0.000281
+[18:42:37] Step 42400 | Loss: 3.1127 | Time: 140.99ms | LR: 0.000280
+[18:42:51] Step 42500 | Validation Loss: 3.1099
+[18:42:51] Saved checkpoint: step 42500
+[18:42:59] Step 42560 | Loss: 3.0847 | Time: 145.77ms | LR: 0.000278
+[18:43:20] Step 42720 | Loss: 3.1541 | Time: 121.87ms | LR: 0.000276
+[18:43:41] Step 42880 | Loss: 3.0266 | Time: 115.28ms | LR: 0.000274
+[18:43:58] Step 43000 | Validation Loss: 3.1139
+[18:43:58] Saved checkpoint: step 43000
+[18:44:04] Step 43040 | Loss: 3.0579 | Time: 141.02ms | LR: 0.000272
+[18:44:26] Step 43200 | Loss: 3.0918 | Time: 157.28ms | LR: 0.000271
+[18:44:47] Step 43360 | Loss: 3.1258 | Time: 146.48ms | LR: 0.000269
+[18:45:08] Step 43500 | Validation Loss: 3.1157
+[18:45:08] Saved checkpoint: step 43500
+[18:45:12] Step 43520 | Loss: 2.9837 | Time: 124.76ms | LR: 0.000267
+[18:45:33] Step 43680 | Loss: 3.0448 | Time: 189.46ms | LR: 0.000265
+[18:45:54] Step 43840 | Loss: 3.1823 | Time: 119.27ms | LR: 0.000264
+[18:46:15] Step 44000 | Loss: 3.0064 | Time: 154.19ms | LR: 0.000262
+[18:46:16] Step 44000 | Validation Loss: 3.0986
+[18:46:16] Saved checkpoint: step 44000
+[18:46:38] Step 44160 | Loss: 3.1178 | Time: 125.83ms | LR: 0.000260
+[18:47:00] Step 44320 | Loss: 3.2291 | Time: 184.84ms | LR: 0.000258
+[18:47:20] Step 44480 | Loss: 3.0988 | Time: 122.51ms | LR: 0.000256
+[18:47:24] Step 44500 | Validation Loss: 3.0919
+[18:47:24] Saved checkpoint: step 44500
+[18:47:43] Step 44640 | Loss: 3.1341 | Time: 156.19ms | LR: 0.000255
+[18:48:05] Step 44800 | Loss: 3.0927 | Time: 133.00ms | LR: 0.000253
+[18:48:26] Step 44960 | Loss: 3.0117 | Time: 121.91ms | LR: 0.000251
+[18:48:33] Step 45000 | Validation Loss: 3.1109
+[18:48:33] Saved checkpoint: step 45000
+[18:48:49] Step 45120 | Loss: 3.0383 | Time: 121.61ms | LR: 0.000249
+[18:49:10] Step 45280 | Loss: 2.9999 | Time: 130.27ms | LR: 0.000248

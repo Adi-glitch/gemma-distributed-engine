@@ -1,0 +1,16 @@
+# .gitignore
+__pycache__/
+*.pyc
+.DS_Store
+
+# Data & Checkpoints
+data/
+checkpoints/
+logs/
+*.pt
+*.bin
+*.memmap
+
+# IDEs
+.vscode/
+.idea/

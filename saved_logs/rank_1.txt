@@ -1,0 +1,10 @@
+[16:48:19] Process 1 started.
+[16:48:22] TP_Rank: 1 | DP_Rank: 0 | Params: 39.37M | Trainable: 39.37M
+[16:49:02] Process 1 started.
+[17:01:56] TP_Rank: 1 | DP_Rank: 0 | Params: 39.37M | Trainable: 39.37M
+[17:02:00] STEP 1 (Activations+Weights) | Curr Mem: 1.10GB | PEAK Mem: 10.20GB
+[17:02:02] STEP 11 (Activations+Weights) | Curr Mem: 1.10GB | PEAK Mem: 10.22GB
+[17:05:40] Process 1 started.
+[17:05:42] TP_Rank: 1 | DP_Rank: 0 | Params: 39.37M | Trainable: 39.37M
+[17:05:47] STEP 1 (Activations+Weights) | Curr Mem: 1.10GB | PEAK Mem: 10.20GB
+[17:05:48] STEP 11 (Activations+Weights) | Curr Mem: 1.10GB | PEAK Mem: 10.22GB
