@@ -119,7 +119,7 @@ TRAIN_CONFIG = {
 ### Single Node (8 GPUs)
 
 ```bash
-torchrun --nproc_per_node=8 train_dist.py
+torchrun --nproc_per_node=8 scripts/train_dist.py
 ```
 
 ### Multi-Node
@@ -127,11 +127,11 @@ torchrun --nproc_per_node=8 train_dist.py
 ```bash
 # Node 0 (master)
 torchrun --nproc_per_node=8 --nnodes=2 --node_rank=0 \
-         --master_addr=<NODE0_IP> --master_port=29500 train_dist.py
+         --master_addr=<NODE0_IP> --master_port=29500 scripts/train_dist.py
 
 # Node 1
 torchrun --nproc_per_node=8 --nnodes=2 --node_rank=1 \
-         --master_addr=<NODE0_IP> --master_port=29500 train_dist.py
+         --master_addr=<NODE0_IP> --master_port=29500 scripts/train_dist.py
 ```
 
 ### Resuming from Checkpoint
